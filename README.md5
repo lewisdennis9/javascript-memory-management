@@ -1,0 +1,7 @@
+# JavaScript Memory Management
+
+## Tips
+- Avoid global variables
+- Remove event listeners when done
+- Use `WeakMap` / `WeakSet` for weak references
+- Clear timers and intervals
